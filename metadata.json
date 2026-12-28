@@ -1,0 +1,6 @@
+{
+  "name": "CheckAllRounder",
+  "description": "Enterprise AI telemetry, anomaly detection, root cause investigation, and read-only live database intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
